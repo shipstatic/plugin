@@ -1,6 +1,6 @@
 # ShipStatic plugin for coding agents
 
-Deploy static websites, landing pages, and prototypes instantly from your coding agent. Free, no account needed.
+Upload your HTML from your coding agent and get a link to share. Free, no account needed.
 
 ## Try it in seconds, no account needed
 
@@ -54,7 +54,7 @@ Ask in your own words, for example:
 - "Make a one-page site for my bakery and give me a link I can share."
 - "Publish the dist folder with ShipStatic's built-in password protection."
 
-You get back a link you can share right away, and a claim link. The site stays up for 3 days, and opening the claim link keeps it for good.
+You get back a link you can share right away, and a claim link. The link works for 3 days, and opening the claim link keeps it for good.
 
 Want it private? Ask for ShipStatic's built-in password protection. Visitors have to type the password before they see anything, on the site's link and on any custom domain pointing at it.
 

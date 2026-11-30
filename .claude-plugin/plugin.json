@@ -3,7 +3,7 @@
   "name": "shipstatic",
   "displayName": "ShipStatic",
   "version": "3.1.12",
-  "description": "Deploy static websites, landing pages, and prototypes instantly. Free, no account needed.",
+  "description": "Upload your HTML and get a link to share. Free, no account needed.",
   "icon": "./assets/logo.png",
   "author": {
     "name": "ShipStatic",
@@ -19,12 +19,16 @@
   "license": "MIT",
   "keywords": [
     "shipstatic",
-    "deploy",
+    "html",
+    "html-hosting",
+    "upload-html",
+    "share-html",
     "hosting",
+    "website",
+    "deploy",
     "static-site",
     "static-hosting",
     "web-hosting",
-    "website",
     "publish",
     "mcp",
     "agent"
